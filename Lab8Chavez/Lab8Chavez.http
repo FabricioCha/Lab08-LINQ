@@ -1,0 +1,6 @@
+@Lab8Chavez_HostAddress = http://localhost:5057
+
+GET {{Lab8Chavez_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
